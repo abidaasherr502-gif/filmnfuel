@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | Film N Fuel</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            FILM N FUEL
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- SHOP INTRO -->
+        <section class="shop-hero">
+
+            <p class="eyebrow">
+                THE COLLECTION
+            </p>
+
+            <h1>
+                Made for the things<br>
+                you love.
+            </h1>
+
+            <p>
+                Personalized pieces made from your memories,
+                passions, and everything that makes something
+                yours.
+            </p>
+
+        </section>
+
+
+        <!-- PRODUCTS -->
+        <section class="shop-products">
+
+            <div class="shop-grid">
+
+                <!-- PRODUCT 1 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/magazine.png"
+                            alt="Personalized magazine"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h2>Personalized Magazines</h2>
+
+                        <p>
+                            Turn your memories, stories, and favorite
+                            moments into a magazine made just for you.
+                        </p>
+
+                        <button class="customize-button"type="button"onclick="openCustomize('Magazines')">Customize yours→ </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/polaroid.png"
+                            alt="Personalized Polaroid"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h2>Personalized Polaroids</h2>
+
+                        <p>
+                            Your favorite memories turned into
+                            something you can keep close.
+                        </p>
+
+                        <button class="customize-button"type="button"onclick="openCustomize('Polaroid')">Customize yours→ </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/keychain.png"
+                            alt="Custom car keychain"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h2>Car Keychains</h2>
+
+                        <p>
+                            Small personalized details made for
+                            people who love their cars.
+                        </p>
+
+                        <button class="customize-button"type="button"onclick="openCustomize('Keychain')">Customize yours→ </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/frame.png"
+                            alt="Custom frame"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h2>Custom Frames</h2>
+
+                        <p>
+                            Turn meaningful moments into
+                            something worth keeping.
+                        </p>
+
+                        <button class="customize-button"type="button"onclick="openCustomize('Frame')">Customize yours→ </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 5 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/poster.png"
+                            alt="Custom car poster"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h2>Car Posters</h2>
+
+                        <p>
+                            Automotive artwork created around
+                            the cars you love.
+                        </p>
+
+                        <button class="customize-button"type="button"onclick="openCustomize('Poster')">Customize yours→ </button>
+
+                    </div>
+
+                </article>
+
+                <!--PRODUCT 6-->
+
+                 <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/hamper.png"
+                            alt="Custom Gift Hampers"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h2>Gift Hampers</h2>
+
+                        <p>
+                            A colllection of little gifts, put together just for them.
+                        </p>
+
+                        <button class="customize-button"type="button"onclick="openCustomize('Hamper')">Customize yours→ </button>
+
+                    </div>
+
+                </article>
+
+                <!--PRODUCT 7-->
+                 <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/stencil.png"
+                            alt="Custom stencil portraits"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h2>Stencil Portraits</h2>
+
+                        <p>
+                            Custom stencil artwork made from your favorite photo, designed to turn memories into something truly unique.
+                        </p>
+
+                        <button class="customize-button"type="button"onclick="openCustomize('Portrait')">Customize yours→ </button>
+
+                    </div>
+
+                </article>
+
+                <!--PRODUCT 8-->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img
+                            src="images/nameslip.png"
+                            alt="Custom Nameslip"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <h2>Custom Nameslip</h2>
+
+                        <p>
+                            Personalized name slips designed with your name and style, made just for you.
+                        </p>
+
+                        <button class="customize-button"type="button"onclick="openCustomize('Nameslip')">Customize yours→ </button>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+        <section class="customize-section" id="customize-section">
+
+    <div class="customize-container">
+
+        <p class="eyebrow">
+            CUSTOMIZE YOUR ORDER
+        </p>
+
+        <h2 id="custom-product-name">
+            Your Product
+        </h2>
+
+        <p class="customize-description">
+            Upload the image you would like us to use
+            and tell us what you'd like us to create.
+        </p>
+
+        <form class="customize-form">
+
+            <label for="product-image">
+                Upload your image
+            </label>
+
+            <input
+                type="file"
+                id="product-image"
+                name="product-image"
+                accept="image/*"
+            >
+
+            <label for="order-description">
+                Tell us what you'd like
+            </label>
+
+            <textarea
+                id="order-description"
+                name="order-description"
+                rows="6"
+                placeholder="Describe what you'd like us to create..."
+            ></textarea>
+
+            <button
+              type="button"
+              class="button"
+              onclick="alert('Your customization form is ready. We will connect the submission system later.')"
+            >
+             Submit Request
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+        <!-- CUSTOM ORDER -->
+        <section class="shop-custom">
+
+            <p class="eyebrow">
+                HAVE YOUR OWN IDEA?
+            </p>
+
+            <h2>
+                Let's make something<br>
+                that's completely yours.
+            </h2>
+
+            <p>
+                If you have an idea that isn't listed here,
+                tell us what you're imagining.
+            </p>
+
+            <a href="contact.html" class="button">
+                Make a Custom Request
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            FILM N FUEL
+        </div>
+
+        <p>
+            Made to remember. Made to be yours.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <a
+            href="https://www.instagram.com/film_n_fuel/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="instagram-link"
+        >
+            @film_n_fuel
+        </a>
+
+        <p class="copyright">
+            © 2026 Film N Fuel
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+
+    <script>
+function openCustomize(productName) {
+
+    document.getElementById("custom-product-name").textContent =
+        productName;
+
+    document.getElementById("customize-section").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+</script>
+
+</body>
+</html>

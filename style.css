@@ -1,0 +1,896 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f4ef;
+    color: #222;
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    height: 80px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f7f4ef;
+    border-bottom: 1px solid #ded9d0;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    font-size: 14px;
+    transition: opacity 0.3s ease;
+}
+
+.navbar nav a:hover {
+    opacity: 0.5;
+}
+
+
+/* =========================
+   COMMON
+========================= */
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #222;
+    color: white;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: transform 0.3s ease,
+                background 0.3s ease;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    background: #444;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid #222;
+    padding-bottom: 3px;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: auto;
+    padding: 90px 7%;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.hero-text h1 {
+    font-family: Georgia, "Times New Roman",
+  serif;
+    font-size: clamp(52px, 6vw, 76px);
+    line-height: 0.98;
+    font-weight: 400;
+    margin-bottom: 28px;
+}
+
+.hero-text > p:not(.eyebrow) {
+    max-width: 500px;
+    font-size: 17px;
+    color: #555;
+}
+
+.hero-image {
+    height: 100%;
+    object-fit: contain;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.hero-image img {
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+
+/* =========================
+   INTRO
+========================= */
+
+.intro {
+    padding: 60px 15%;
+    text-align: center;
+    background: #e9e1d5;
+}
+
+.intro h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.05;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.intro > p:last-child {
+    max-width: 600px;
+    margin: auto;
+    color: #555;
+}
+
+
+/* =========================
+   FEATURED PRODUCTS
+========================= */
+
+.featured {
+    padding: 80px 6%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(38px, 4vw, 55px);
+    font-weight: 400;
+    line-height: 1;
+}
+
+.section-heading .text-link {
+    margin-bottom: 4px;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.featured-card {
+    cursor: pointer;
+}
+
+.card-image {
+    height: 360px;
+    object-fit: contain;
+    overflow: hidden;
+    background: #e8e4de;
+    margin-bottom: 18px;
+}
+
+.card-image img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.featured-card:hover .card-image img {
+    transform: scale(1.04);
+}
+
+.featured-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.featured-card p {
+    font-size: 14px;
+    color: #777;
+}
+
+
+/* =========================
+   BRAND SECTION
+========================= */
+
+.brand-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #ded4c7;
+}
+
+.brand-image {
+    height: 650px;
+}
+
+.brand-image img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.brand-text {
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.brand-text h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(45px, 5vw, 65px);
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 28px;
+}
+
+.brand-text p:not(.eyebrow) {
+    max-width: 500px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   CUSTOM ORDER
+========================= */
+
+.custom {
+    padding: 130px 6%;
+    text-align: center;
+    background: #222;
+    color: white;
+}
+
+.custom .eyebrow {
+    color: #bbb;
+}
+
+.custom h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.custom > p:not(.eyebrow) {
+    max-width: 500px;
+    margin: auto;
+    color: #bbb;
+}
+
+.custom .button {
+    background: white;
+    color: #222;
+}
+
+.custom .button:hover {
+    background: #e9e1d5;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 60px 6%;
+    text-align: center;
+    background: #f7f4ef;
+}
+
+.footer-logo {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    font-size: 14px;
+}
+
+.instagram-link {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 11px;
+    color: #999;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .hero-image {
+        height: 500px;
+    }
+
+    .featured-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .brand-section {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-image {
+        height: 500px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar nav {
+        gap: 17px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 55px 5%;
+        min-height: auto;
+        gap: 35px;
+    }
+
+    .hero-text h1 {
+        font-size: 48px;
+    }
+
+    .hero-text > p:not(.eyebrow) {
+        font-size: 15px;
+    }
+
+    .hero-image {
+        height: 430px;
+    }
+
+    .intro {
+        padding: 80px 7%;
+    }
+
+    .featured {
+        padding: 80px 5%;
+    }
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading .text-link {
+        margin-top: 20px;
+    }
+
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-image {
+        height: 430px;
+    }
+
+    .brand-image {
+        height: 430px;
+    }
+
+    .brand-text {
+        padding: 60px 7%;
+    }
+
+    .custom {
+        padding: 90px 7%;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+
+}
+/* =========================
+   SHOP PAGE
+========================= */
+
+.shop-hero {
+    padding: 100px 6% 80px;
+    max-width: 850px;
+}
+
+.shop-hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(50px, 6vw, 80px);
+    line-height: 0.98;
+    font-weight: 400;
+    margin-bottom: 28px;
+}
+
+.shop-hero > p:last-child {
+    max-width: 520px;
+    font-size: 17px;
+    color: #555;
+}
+
+
+/* PRODUCTS */
+
+.shop-products {
+    padding: 20px 6% 80px;
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 70px 30px;
+}
+
+.product-card {
+    cursor: pointer;
+}
+
+.product-image {
+    height: 520px;
+    object-fit: contain;
+    overflow: hidden;
+    background: #e8e4de;
+    margin-bottom: 22px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.03);
+}
+
+.product-info h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 27px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.product-info p {
+    max-width: 500px;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.product-link {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid #222;
+    padding-bottom: 3px;
+    transition: opacity 0.3s ease;
+}
+
+.product-link:hover {
+    opacity: 0.5;
+}
+
+
+/* CUSTOM REQUEST */
+
+.shop-custom {
+    padding: 100px 6%;
+    text-align: center;
+    background: #e9e1d5;
+}
+
+.shop-custom h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.05;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.shop-custom > p:not(.eyebrow) {
+    max-width: 500px;
+    margin: auto;
+    color: #555;
+}
+
+/* =========================
+   SHOP CUSTOMIZATION
+========================= */
+
+.customize-section {
+    padding: 100px 6%;
+    background: #e9e1d5;
+}
+
+.customize-container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.customize-container h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.customize-description {
+    max-width: 550px;
+    color: #555;
+    margin-bottom: 45px;
+}
+
+.customize-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.customize-form label {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.customize-form input[type="file"] {
+    margin-bottom: 30px;
+    padding: 12px;
+    background: #f7f4ef;
+    border: 1px solid #cfc8bd;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.customize-form textarea {
+    width: 100%;
+    resize: vertical;
+    padding: 15px;
+    margin-bottom: 25px;
+    background: #f7f4ef;
+    border: 1px solid #cfc8bd;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.customize-form textarea:focus {
+    border-color: #222;
+}
+
+.customize-form .button {
+    border: none;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .customize-section {
+        padding: 75px 5%;
+    }
+
+    .customize-container h2 {
+        font-size: 45px;
+    }
+
+}
+
+/* SHOP MOBILE */
+
+@media (max-width: 600px) {
+
+    .shop-hero {
+        padding: 70px 5% 55px;
+    }
+
+    .shop-hero h1 {
+        font-size: 48px;
+    }
+
+    .shop-hero > p:last-child {
+        font-size: 15px;
+    }
+
+    .shop-products {
+        padding: 10px 5% 60px;
+    }
+
+    .shop-grid {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .product-image {
+        height: 430px;
+    }
+
+    .product-info h2 {
+        font-size: 25px;
+    }
+
+    .shop-custom {
+        padding: 80px 7%;
+    }
+
+}
+
+/* =========================
+   SHOP BUTTONS
+========================= */
+
+.customize-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 20px;
+    border: 1px solid #222;
+    border-radius: 25px;
+    background: transparent;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.customize-button:hover {
+    background: #222;
+    color: white;
+    transform: translateY(-2px);
+}
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact-hero {
+    padding: 110px 6% 100px;
+    max-width: 950px;
+}
+
+.contact-hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(55px, 6vw, 82px);
+    line-height: 0.98;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.contact-hero > p:last-child {
+    max-width: 570px;
+    font-size: 17px;
+    color: #555;
+}
+
+
+/* CONTACT OPTIONS */
+
+.contact-options {
+    padding: 100px 6%;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 100px;
+    background: #e9e1d5;
+}
+
+.contact-intro h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(40px, 4vw, 58px);
+    line-height: 1.05;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.contact-intro > p:last-child {
+    max-width: 420px;
+    font-size: 15px;
+    color: #555;
+}
+
+
+/* CONTACT CARDS */
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-card {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    gap: 25px;
+    padding: 35px 0;
+    border-top: 1px solid #c9c0b3;
+}
+
+.contact-card:last-child {
+    border-bottom: 1px solid #c9c0b3;
+}
+
+.contact-number {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #999;
+}
+
+.contact-card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 7px;
+}
+
+.contact-card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.contact-card strong {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-card:hover strong {
+    opacity: 0.5;
+}
+
+
+/* CONTACT NOTE */
+
+.contact-note {
+    padding: 110px 15%;
+    text-align: center;
+}
+
+.contact-note h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(42px, 5vw, 62px);
+    line-height: 1;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.contact-note > p:last-child {
+    max-width: 550px;
+    margin: auto;
+    font-size: 15px;
+    color: #666;
+}
+
+
+/* CONTACT MOBILE */
+
+@media (max-width: 800px) {
+
+    .contact-options {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .contact-hero {
+        padding: 70px 5% 65px;
+    }
+
+    .contact-hero h1 {
+        font-size: 48px;
+    }
+
+    .contact-hero > p:last-child {
+        font-size: 15px;
+    }
+
+    .contact-options {
+        padding: 70px 5%;
+    }
+
+    .contact-card {
+        grid-template-columns: 35px 1fr;
+        gap: 15px;
+    }
+
+    .contact-card h3 {
+        font-size: 26px;
+    }
+
+    .contact-note {
+        padding: 80px 7%;
+    }
+
+}
